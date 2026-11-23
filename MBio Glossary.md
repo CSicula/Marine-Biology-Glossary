@@ -41,7 +41,9 @@
 * Germ layers - Layers of cells present in gastrulation: the Ectoderm, Mesoderm or the Endoderm.
 * Gibberellin - Phytohormone responsible for a variety of functions including growth, flowering and fruit development.
 * Gravitropism - The growth of a plant with respect to gravity i.e. the upward growth of shoots and downward growth of roots.
+* Heterochrony - An evolutionary and genetic change in when, and how quickly, parts of an animal develop in its life cycle.
 * Holoblastic - Division process in early development by which the entire zygote divides.
+* Hourglass model - A model for development within a phylum that suggests the middle stage of development is very similar across a phylum, whereas species diverge in early and late stages.
 * Homeotic - A biological process mediated by hormones/homeostasis.
 * Hox genes - Genes responsible for determining the posterior and anterior (back and front) ends of an animal. Absent in ctenophores and sponges and reduced in cnidarians.
 * Inductive interactions - Interactions between two cells in which information/signals are passed between them.
@@ -54,6 +56,7 @@
 * Neural groove - A shallow groove along the neural plate of an embryo.
 * Neural plate - A thickened plate of the ectoderm in embryos.
 * Notochord - A chord running through the mesoderm of embryos, acts as a signalling centre and later develops into the spinal nerve chord.
+* Ontogeny - The development of an organism throughout its lifecycle.
 * Organ primordia - Early cell clusters in embryos that give rise to organs.
 * Organogenesis - A stage of embryonic development where the germ layers develop into tissues and organise into the organs.
 * Parasegments - A distinct division expressed in segmentation in a developing embryo.
@@ -66,6 +69,7 @@
 * Proteolysis - The breaking down of proteins into smaller polypeptides and proteins.
 * Protoderm - the outermost meristem tissue of the apical meristem (consisting of the epidermis and root hairs); the main source of new growth. Also refers to the growing regions of plant embryos.
 * Quiescent centre - A group of specialised meristem cells in the RAM responsible for the maintenance of the meristem tissue in the RAM.
+* Recapitulation theory - A disproven theory that animals developed by building on top of the genetics of an ancestral form, e.g. a frog embryo develops on top of a fish embryo.
 * Scarecrow (SCR) - A transcription factor assisting with the differentiation of meristem cells into the endodermis and cortex.
 * Second messenger - Signalling molecules that carry and amplify information in plants.
 * Shortroot (SHR) - A transcription factor responsible for the differentiation of meristem cells into the endodermis. It also induces the expression of SCR.
@@ -87,7 +91,7 @@
 
 
 * \[p]
-* Actin - A protein involved with muscle contraction. 
+* Actin - A protein involved with muscle contraction.
 * EMB30 - A plant mutant involved with cell cleavage in plant zygotes.
 * FASS - A plant mutant involved with cell cleavage in plant zygotes.
 * FGF - Growth factor signalling proteins with a variety of applications.
